@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cara Bikin Analisis Keuangan Bulanan di Excel (Panduan Lengkap)</title>
+  <meta name="description" content="Tutorial step-by-step membuat analisis keuangan bulanan di Excel untuk pemula. Gratis dan mudah diikuti." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Keuangan<span>Rapi</span></a>
+      <nav>
+        <a href="index.html">Beranda</a>
+        <a href="artikel.html">Panduan</a>
+        <a href="katalog.html">Produk</a>
+      </nav>
+    </div>
+  </header>
+
+  <article class="container article">
+    <h1>Cara Bikin Analisis Keuangan Bulanan di Excel</h1>
+    <p class="muted">Panduan pemula · ± 8 menit baca</p>
+
+    <p>Banyak orang pengen ngatur keuangan tapi bingung mulai dari mana. Tenang, di artikel ini kamu bakal belajar bikin analisis keuangan bulanan sederhana di Excel, langkah demi langkah.</p>
+
+    <h2>1. Siapkan Kolom Dasar</h2>
+    <p>Buat sheet baru dan isi kolom: <strong>Tanggal</strong>, <strong>Keterangan</strong>, <strong>Kategori</strong>, <strong>Pemasukan</strong>, dan <strong>Pengeluaran</strong>. Lima kolom ini sudah cukup untuk mencatat semua transaksi harianmu.</p>
+
+    <h2>2. Catat Transaksi Harian</h2>
+    <p>Setiap kali ada uang masuk atau keluar, catat di baris baru. Konsistensi di sini kuncinya. Kategorikan pengeluaran (makan, transport, tagihan) supaya gampang dianalisis nanti.</p>
+
+    <h2>3. Hitung Total Otomatis</h2>
+    <p>Pakai rumus <code>=SUM(D2:D100)</code> untuk total pemasukan dan <code>=SUM(E2:E100)</code> untuk total pengeluaran. Sisa saldo: <code>=Total_Pemasukan-Total_Pengeluaran</code>.</p>
+
+    <h2>4. Analisis per Kategori</h2>
+    <p>Gunakan <code>SUMIF</code>, misalnya <code>=SUMIF(C:C;"Makan";E:E)</code>, untuk tahu berapa pengeluaran tiap kategori. Dari sini kamu bisa lihat ke mana uang paling banyak “lari”.</p>
+
+    <h2>5. Bikin Grafik Sederhana</h2>
+    <p>Sorot data kategori → Insert → Pie/Bar Chart. Visual ini bikin kamu langsung paham pola pengeluaran tanpa harus baca angka satu-satu.</p>
+
+    <aside class="promo">
+      <h3>Males bikin dari nol?</h3>
+      <p>Pakai <strong>template siap pakai</strong> kami. Tinggal isi pemasukan &amp; pengeluaran, dashboard dan grafik update otomatis.</p>
+      <a href="katalog.html" class="btn btn-primary">Lihat Template Siap Pakai</a>
+    </aside>
+
+    <h2>6. Review Tiap Akhir Bulan</h2>
+    <p>Luangkan 15 menit tiap akhir bulan untuk lihat: apakah pengeluaran melebihi pemasukan? Kategori mana yang bisa dihemat? Dari sini kamu bisa atur target bulan depan.</p>
+
+    <h2>Penutup</h2>
+    <p>Selamat! Kamu sudah punya sistem analisis keuangan bulanan sederhana. Kalau mau langsung jadi tanpa setup rumus, template kami sudah menyiapkan semuanya untukmu.</p>
+
+    <aside class="promo">
+      <h3>Mau langsung beres?</h3>
+      <p>Template kami sudah lengkap dengan rumus, dashboard, dan grafik. Cocok untuk UMKM, freelancer, karyawan, dan mahasiswa.</p>
+      <a href="katalog.html" class="btn btn-primary">Beli Template Sekarang</a>
+    </aside>
+  </article>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 KeuanganRapi. Pembayaran &amp; pengiriman produk via Lynk.id.</p>
+    </div>
+  </footer>
+</body>
+</html>

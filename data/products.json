@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "analisis-keuangan-bulanan",
+    "name": "Template Analisis Keuangan Bulanan",
+    "category": "Keuangan Pribadi",
+    "price": 49000,
+    "shortDesc": "Pantau pemasukan, pengeluaran, dan sisa saldo otomatis tiap bulan.",
+    "description": "Template Excel siap pakai untuk mencatat dan menganalisis keuangan bulanan. Cukup isi pemasukan dan pengeluaran, ringkasan & grafik otomatis terupdate. Cocok buat karyawan dan mahasiswa yang mau mulai budgeting tanpa ribet.",
+    "image": "https://placehold.co/600x400?text=Analisis+Keuangan",
+    "features": [
+      "Dashboard ringkasan otomatis",
+      "Grafik pemasukan vs pengeluaran",
+      "Kategori pengeluaran fleksibel",
+      "Panduan pengisian di dalam file"
+    ],
+    "lynkUrl": "https://lynk.id/PLACEHOLDER/analisis-keuangan-bulanan"
+  },
+  {
+    "slug": "arus-kas-umkm",
+    "name": "Template Arus Kas & Laba Rugi UMKM",
+    "category": "UMKM",
+    "price": 79000,
+    "shortDesc": "Catat arus kas dan hitung laba rugi bulanan usaha kecil.",
+    "description": "Dirancang untuk UMKM yang ingin memantau arus kas masuk-keluar dan mengetahui laba rugi tiap bulan. Dilengkapi laporan sederhana yang gampang dibaca tanpa background akuntansi.",
+    "image": "https://placehold.co/600x400?text=Arus+Kas+UMKM",
+    "features": [
+      "Pencatatan arus kas harian",
+      "Laporan laba rugi otomatis",
+      "Rekap per kategori produk",
+      "Cocok untuk warung & toko online"
+    ],
+    "lynkUrl": "https://lynk.id/PLACEHOLDER/arus-kas-umkm"
+  },
+  {
+    "slug": "budgeting-freelancer",
+    "name": "Template Budgeting Freelancer",
+    "category": "Freelancer",
+    "price": 59000,
+    "shortDesc": "Rapikan pemasukan tidak tetap dan rencanakan tabungan.",
+    "description": "Khusus freelancer dengan pemasukan naik-turun. Bantu kamu mengalokasikan dana untuk kebutuhan, dana darurat, dan tabungan meski income tidak menentu.",
+    "image": "https://placehold.co/600x400?text=Budgeting+Freelancer",
+    "features": [
+      "Alokasi otomatis per persentase",
+      "Tracker proyek & invoice",
+      "Simulasi dana darurat",
+      "Reminder tabungan bulanan"
+    ],
+    "lynkUrl": "https://lynk.id/PLACEHOLDER/budgeting-freelancer"
+  }
+]
